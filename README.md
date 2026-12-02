@@ -8,7 +8,9 @@
 
 Desenvolvo aplicações web de ponta a ponta — interfaces em **React/Next.js** e APIs em **Node.js** com **PostgreSQL** — e trago da infraestrutura o olhar para o que acontece depois do deploy: redes, servidores, segurança e automação.
 
-Hoje sou **Analista de TI Pleno na Ultra Displays**, onde cuido de Windows Server, Active Directory e firewall, e escrevo scripts que tiram trabalho manual do caminho.
+Hoje sou **Analista de TI Pleno na Ultra Displays**, onde desenvolvo os sistemas internos da empresa (como o SGSST, de Segurança do Trabalho) e cuido de Windows Server, Active Directory e firewall. Fora dela, criei o **Menuzeiro**, uma plataforma de cardápios online com pedidos, Pix e assinatura.
+
+🖥️ **Portfólio:** [diegoflausino.vercel.app](https://diegoflausino.vercel.app) · projetos, estudo de caso e currículo
 
 ```ts
 const diego = {
@@ -32,14 +34,12 @@ const diego = {
 
 ### No momento
 
-- 🔧 Automatizando rotinas de TI na Ultra Displays
-- 🧱 Construindo projetos full stack com Next.js, Node.js e PostgreSQL
+- 🦺 Desenvolvendo o SGSST, o sistema de Segurança do Trabalho da Ultra Displays
+- 🍔 Evoluindo o Menuzeiro: novas lojas, assinaturas e adicionais no cardápio
 - 📚 Estudando arquitetura de APIs, testes e boas práticas de deploy
 
 ### Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-diego--flausino-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzek05IDloMy44djEuN2guMWMuNS0xIDEuOC0yIDMuNy0yIDQgMCA0LjcgMi42IDQuNyA2VjIxaC00di01LjZjMC0xLjMgMC0zLTEuOS0zcy0yLjEgMS40LTIuMSAyLjlWMjFIOXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/diego-flausino/)
 [![E-mail](https://img.shields.io/badge/E--mail-diegocflausino%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:diegocflausino@gmail.com)
-<!-- Quando o portfólio estiver no ar, descomente e troque a URL:
-[![Portfólio](https://img.shields.io/badge/Portfólio-acessar-3B82F6?style=flat-square&logo=googlechrome&logoColor=white)](https://SEU-DOMINIO)
--->
+[![Portfólio](https://img.shields.io/badge/Portfólio-diegoflausino.vercel.app-3B82F6?style=flat-square&logo=googlechrome&logoColor=white)](https://diegoflausino.vercel.app)
